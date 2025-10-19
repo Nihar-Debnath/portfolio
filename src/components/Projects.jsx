@@ -29,7 +29,6 @@ function Projects() {
             <h3>{p.name}</h3>
             <p>{p.desc}</p>
 
-            {/* ✅ Corrected button with link */}
             <button
               className="btn"
               onClick={() => window.open(p.link, "_blank")}
