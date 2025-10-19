@@ -1,0 +1,11 @@
+.app {
+  font-family: "Poppins", sans-serif;
+  color: #222;
+  background: linear-gradient(135deg, #f5f5f5, #e8f0ff);
+  transition: all 0.4s ease;
+}
+
+.app.dark {
+  background: linear-gradient(135deg, #0a0a0a, #1a1a1a);
+  color: #f3f3f3;
+}
